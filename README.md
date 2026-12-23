@@ -27,6 +27,7 @@ For 7+ years I built and ran batch data pipelines where the business rules have 
 - [sas-analytics-project](https://github.com/sahithisarvepalli/sas-analytics-project): **the enterprise SAS version.** Insurance claims analytics built the way regulated insurers work, with controlled, auditable SAS runs that turn raw public claims data into results a business user can trust. See the [SAS dashboard](https://sahithisarvepalli.github.io/sas-analytics-project/).
 - [insurance-analytics-project](https://github.com/sahithisarvepalli/insurance-analytics-project): **the open-source version.** The same business questions answered in Python and SQL, fully automated and with no licensed software. See the [Python dashboard](https://sahithisarvepalli.github.io/insurance-analytics-project/).
 - [sas-modernization-lab](https://github.com/sahithisarvepalli/sas-modernization-lab): where I practise modern SAS on a realistic ACA reporting pipeline, alongside a hands-on field guide for learning and debugging SAS.
+- **New to these projects?** [Start here](docs/start-here.md) explains all three from the basics.
 - **How I build them:** every change goes through version control and automated checks, and the SAS runs leave a saved log as proof that the code works.
 
 **Where I'm taking it**
