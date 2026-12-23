@@ -25,15 +25,16 @@ For 7+ years I built and ran batch data pipelines where the business rules have 
 **Built today**
 
 - [sas-analytics-project](https://github.com/sahithisarvepalli/sas-analytics-project): **the enterprise SAS version.** Insurance claims analytics built the way regulated insurers work, with controlled, auditable SAS runs that turn raw public claims data into results a business user can trust. See the [SAS dashboard](https://sahithisarvepalli.github.io/sas-analytics-project/).
-- [insurance-analytics-project](https://github.com/sahithisarvepalli/insurance-analytics-project): **the open-source version.** The same business questions answered in Python and SQL, fully automated and with no licensed software. See the [Python dashboard](https://sahithisarvepalli.github.io/insurance-analytics-project/).
 - [sas-modernization-lab](https://github.com/sahithisarvepalli/sas-modernization-lab): where I practise modern SAS on a realistic ACA reporting pipeline, alongside a hands-on field guide for learning and debugging SAS.
 - **How I build them:** every change goes through version control and automated checks, and the SAS runs leave a saved log as proof that the code works.
 
-**Where I'm taking it**
+**Where the idea came from:** [insurance-analytics-project](https://github.com/sahithisarvepalli/insurance-analytics-project), a Python and SQL claims pipeline I built with AI tools, which showed me the whole flow from client file to report.
 
-- **SAS that teams can rely on:** production-grade programs that are easy to read, safe to rerun and simple to audit.
-- **Insurance and benefits expertise:** deeper claims, eligibility and regulatory reporting knowledge, so the numbers are right for the business and not only in the code.
-- **Trusted modernization:** helping teams move from legacy batch to modern SAS and cloud platforms, with proof that the results still match.
+**What I want to work on next**
+
+- **SAS modernization:** moving legacy batch jobs to modern SAS and cloud platforms, and proving the new results match the old ones.
+- **Claims, eligibility and regulatory reporting:** building on my ACA and benefits experience, where a wrong number affects real people.
+- **SAS programs that last:** code the next person can read, rerun safely and trace when an auditor asks.
 
 ---
 
