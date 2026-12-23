@@ -25,7 +25,7 @@ On this page:
 7. [Predicting high-cost members](#7-predicting-high-cost-members)
 8. [How the code is managed](#8-how-the-code-is-managed)
 9. [The same job in Python and in SAS](#9-the-same-job-in-python-and-in-sas)
-10. [What the work taught us](#10-what-the-work-taught-us)
+10. [Best practices behind the projects](#10-best-practices-behind-the-projects)
 11. [Glossary](#11-glossary)
 12. [Check yourself](#12-check-yourself)
 
@@ -336,20 +336,19 @@ SAS's free service for learning. One command saves the **log**, SAS's diary of t
 GitHub. Each log contains a fingerprint of the code that ran, so GitHub can tell if the code changed
 afterwards. The SAS guides explain this step by step.
 
-## 10. What the work taught us
+## 10. Best practices behind the projects
 
-These are real problems from the three projects. Each one changed how the code works today.
-
-| What happened | What we do now |
+| Practice | Why |
 | --- | --- |
-| One point on a chart showed a single patient's bill | Groups under 11 claims are hidden, and so is a second group when needed |
-| Reports showed charts made of placeholder values | A report is left out when the file has no data for it |
-| The model was scored on accuracy, where always saying "no" gets 90% | AUC, share found and correct flags, on people it has not seen |
-| Wrong formulas passed every test | Tests compare results with totals worked out by hand |
-| Rerunning an old day gave different ages | One run date for every step |
-| A failure halfway left a half-filled warehouse | All or nothing |
-| "Loss ratio" was used for something else | The Python project renamed it to paid-to-billed |
-| Nobody could tell if SAS code had really been run | Every change to the SAS pipelines needs a new log, with fingerprints of the code |
+| Stop when something is wrong | A wrong number on a report is worse than no report |
+| Check totals between steps | It shows lost and doubled rows at once |
+| Never invent a missing value | Nobody can tell it from a real one later |
+| Protect people, not only names | A group of one claim is one person |
+| Judge a model on people it has not seen | It may only remember the ones it has seen |
+| Make small changes, each checked and reviewed | It is easy to find what broke |
+| Show proof that the code ran | Code that looks right can still fail |
+
+Each project guide has its own list, with examples from that project.
 
 ## 11. Glossary
 
