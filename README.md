@@ -1,6 +1,6 @@
 # Hi, I'm Sahithi Sarvepalli 👋
 
-### SAS & SQL data integration for benefits and insurance · 7+ years · ex-Aon/Alight, Wipro, Swiss Re
+### SAS & SQL data integration for benefits and insurance · 8 years · ex-Aon/Alight, Wipro, Swiss Re
 
 For 8 years I built and ran batch data pipelines where the business rules have to be exactly right: ACA reporting, client data integration and mapping to global data formats. Now I'm building insurance analytics directly in SAS, with modern practice around it: version control, pull requests, CI that checks the SAS run logs, and data quality checks that stop a bad run.
 
